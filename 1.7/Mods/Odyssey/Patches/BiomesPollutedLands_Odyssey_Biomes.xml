@@ -2,7 +2,7 @@
 <Patch>
 
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/BiomeDef[defName="LavaField"]/wildAnimals</xpath>
+		<xpath>Defs/BiomeDef[defName="LavaField"]/pollutionWildAnimals</xpath>
 		<value>
 			<BMT_Megaroach MayRequire="Ludeon.RimWorld.Biotech">0.2</BMT_Megaroach>
 			<BMT_Megaphorid MayRequire="Ludeon.RimWorld.Biotech">0.01</BMT_Megaphorid>  
@@ -15,7 +15,7 @@
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/BiomeDef[defName="Scarlands"]/wildAnimals</xpath>
+		<xpath>Defs/BiomeDef[defName="Scarlands"]/pollutionWildAnimals</xpath>
 		<value>
 			<BMT_Megaroach MayRequire="Ludeon.RimWorld.Biotech">0.2</BMT_Megaroach>
 			<BMT_Megaphorid MayRequire="Ludeon.RimWorld.Biotech">0.01</BMT_Megaphorid>  
@@ -35,7 +35,7 @@
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/BiomeDef[defName="Grasslands"]/wildAnimals</xpath>
+		<xpath>Defs/BiomeDef[defName="Grasslands"]/pollutionWildAnimals</xpath>
 		<value>
 			<BMT_Megaroach MayRequire="Ludeon.RimWorld.Biotech">0.2</BMT_Megaroach>
 			<BMT_Megaphorid MayRequire="Ludeon.RimWorld.Biotech">0.01</BMT_Megaphorid>   		
@@ -54,7 +54,7 @@
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/BiomeDef[defName="Glowforest"]/wildAnimals</xpath>
+		<xpath>Defs/BiomeDef[defName="Glowforest"]/pollutionWildAnimals</xpath>
 		<value>
 			<BMT_Megaroach MayRequire="Ludeon.RimWorld.Biotech">0.2</BMT_Megaroach>
 			<BMT_Megaphorid MayRequire="Ludeon.RimWorld.Biotech">0.01</BMT_Megaphorid>  
@@ -75,7 +75,7 @@
 	</Operation>
 
 	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/BiomeDef[defName="GlacialPlain"]/wildAnimals</xpath>
+		<xpath>Defs/BiomeDef[defName="GlacialPlain"]/pollutionWildAnimals</xpath>
 		<value>
 			<BMT_Megaroach MayRequire="Ludeon.RimWorld.Biotech">0.2</BMT_Megaroach>
 			<BMT_Megaphorid MayRequire="Ludeon.RimWorld.Biotech">0.01</BMT_Megaphorid>  
