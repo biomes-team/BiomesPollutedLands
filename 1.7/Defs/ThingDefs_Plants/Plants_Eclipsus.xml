@@ -33,6 +33,7 @@
 			<wildClusterWeight>50</wildClusterWeight>
 			<wildOrder>1</wildOrder>
 			<wildEqualLocalDistribution>false</wildEqualLocalDistribution>
+			<wildPlantUseDistanceToShore>true</wildPlantUseDistanceToShore>
 		</plant>
 	</ThingDef>
 
@@ -68,6 +69,7 @@
 			<wildClusterWeight>50</wildClusterWeight>
 			<wildOrder>1</wildOrder>
 			<wildEqualLocalDistribution>false</wildEqualLocalDistribution>
+			<wildPlantUseDistanceToShore>true</wildPlantUseDistanceToShore>
 		</plant>
 	</ThingDef>
 </Defs>
