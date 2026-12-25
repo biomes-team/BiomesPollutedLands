@@ -34,6 +34,7 @@
 			<wildEqualLocalDistribution>false</wildEqualLocalDistribution>
 		    <pollution>PollutedOnly</pollution>
 			<fertilitySensitivity>0</fertilitySensitivity>
+			<wildPlantUseDistanceToShore>true</wildPlantUseDistanceToShore>
 		</plant>
 	</ThingDef>
 
